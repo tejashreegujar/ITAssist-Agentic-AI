@@ -1,0 +1,26 @@
+[
+  {
+    "ticket_id": "TKTDE000001",
+    "employee_id": "EMP1024",
+    "issue": "Outlook connection failure.",
+    "category": "Email",
+    "priority": "Medium",
+    "status": "Open"
+  },
+  {
+    "ticket_id": "TKTDE000002",
+    "employee_id": "EMP1024",
+    "issue": "Laptop screen flickering",
+    "category": "Hardware",
+    "priority": "Medium",
+    "status": "In Progress"
+  },
+  {
+    "ticket_id": "TKTDE000003",
+    "employee_id": "EMP1025",
+    "issue": "WiFi connectivity issue",
+    "category": "Network",
+    "priority": "Low",
+    "status": "Open"
+  }
+]

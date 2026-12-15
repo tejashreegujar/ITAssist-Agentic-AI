@@ -1,0 +1,39 @@
+services:
+  api:
+    image: itassist-local:final
+    build:
+      context: .
+      target: release
+      args:
+        INSTALL_HYBRID: ${INSTALL_HYBRID:-false}
+    env_file: .env
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - itassist_data:/opt/itassist/data
+      - itassist_logs:/opt/itassist/logs
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health/ready', timeout=3).close()"]
+      interval: 15s
+      timeout: 5s
+      retries: 10
+      start_period: 60s
+    restart: unless-stopped
+    security_opt:
+      - no-new-privileges:true
+  ui:
+    image: itassist-local:final
+    command: ["python", "-m", "streamlit", "run", "run_dashboard.py", "--server.address=0.0.0.0", "--server.port=8501", "--server.headless=true"]
+    environment:
+      ITASSIST_API_URL: http://api:8000
+    depends_on:
+      api:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:8501:8501"
+    restart: unless-stopped
+    security_opt:
+      - no-new-privileges:true
+volumes:
+  itassist_data:
+  itassist_logs:

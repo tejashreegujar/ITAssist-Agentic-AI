@@ -1,0 +1,2 @@
+# Evaluation demonstration
+Follow README setup in a fresh environment. Sign in as EMP1024. Demonstrate VPN knowledge search, lookup TKTDE000001, multi-turn creation (ask to create a ticket then supply a printer issue), repeat the same issue to show duplicate prevention, and request Outlook connection failed to demonstrate potential duplicate approval. Show audit history after a decision. Explain state, nodes, conditional edges, structured output, Python tool execution and database persistence. Run pytest. Use actual results in the recording, not invented ticket IDs.

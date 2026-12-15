@@ -1,0 +1,242 @@
+[
+  {
+    "query": "My VPN password is not working",
+    "expected": [
+      "KB001"
+    ]
+  },
+  {
+    "query": "Forgot VPN password",
+    "expected": [
+      "KB001"
+    ]
+  },
+  {
+    "query": "Reset my VPN password",
+    "expected": [
+      "KB001"
+    ]
+  },
+  {
+    "query": "How do I reset VPN login credentials?",
+    "expected": [
+      "KB001"
+    ]
+  },
+  {
+    "query": "Where is the VPN forgot password option?",
+    "expected": [
+      "KB001"
+    ]
+  },
+  {
+    "query": "VPN password recovery",
+    "expected": [
+      "KB001"
+    ]
+  },
+  {
+    "query": "I need to change my forgotten VPN password",
+    "expected": [
+      "KB001"
+    ]
+  },
+  {
+    "query": "How do I verify my email for VPN reset?",
+    "expected": [
+      "KB001"
+    ]
+  },
+  {
+    "query": "Laptop is slow",
+    "expected": [
+      "KB002"
+    ]
+  },
+  {
+    "query": "My notebook is slow",
+    "expected": [
+      "KB002"
+    ]
+  },
+  {
+    "query": "How do I restart my laptop?",
+    "expected": [
+      "KB002"
+    ]
+  },
+  {
+    "query": "Check laptop disk space",
+    "expected": [
+      "KB002"
+    ]
+  },
+  {
+    "query": "Laptop pending updates",
+    "expected": [
+      "KB002"
+    ]
+  },
+  {
+    "query": "My laptop needs basic troubleshooting",
+    "expected": [
+      "KB002"
+    ]
+  },
+  {
+    "query": "Notebook running slowly",
+    "expected": [
+      "KB002"
+    ]
+  },
+  {
+    "query": "Laptop issue continues after restart",
+    "expected": [
+      "KB002"
+    ]
+  },
+  {
+    "query": "I cannot access my mailbox",
+    "expected": [
+      "KB003"
+    ]
+  },
+  {
+    "query": "Email access problem",
+    "expected": [
+      "KB003"
+    ]
+  },
+  {
+    "query": "Outlook login issue",
+    "expected": [
+      "KB003"
+    ]
+  },
+  {
+    "query": "Cannot open email application",
+    "expected": [
+      "KB003"
+    ]
+  },
+  {
+    "query": "Check email credentials",
+    "expected": [
+      "KB003"
+    ]
+  },
+  {
+    "query": "Restart my mail application",
+    "expected": [
+      "KB003"
+    ]
+  },
+  {
+    "query": "Email connection problem",
+    "expected": [
+      "KB003"
+    ]
+  },
+  {
+    "query": "Mailbox login not working",
+    "expected": [
+      "KB003"
+    ]
+  },
+  {
+    "query": "WiFi connectivity problem",
+    "expected": [
+      "KB004"
+    ]
+  },
+  {
+    "query": "Wireless connection not working",
+    "expected": [
+      "KB004"
+    ]
+  },
+  {
+    "query": "Reconnect to company WiFi",
+    "expected": [
+      "KB004"
+    ]
+  },
+  {
+    "query": "Check WiFi settings",
+    "expected": [
+      "KB004"
+    ]
+  },
+  {
+    "query": "Restart network adapter for WiFi",
+    "expected": [
+      "KB004"
+    ]
+  },
+  {
+    "query": "Company wireless network disconnected",
+    "expected": [
+      "KB004"
+    ]
+  },
+  {
+    "query": "WiFi internet connection issue",
+    "expected": [
+      "KB004"
+    ]
+  },
+  {
+    "query": "Troubleshoot wireless connectivity",
+    "expected": [
+      "KB004"
+    ]
+  },
+  {
+    "query": "How do I configure a quantum network adapter?",
+    "expected": []
+  },
+  {
+    "query": "How do I repair a dishwasher?",
+    "expected": []
+  },
+  {
+    "query": "How do I replace a laptop keyboard?",
+    "expected": []
+  },
+  {
+    "query": "How do I configure VPN split tunneling?",
+    "expected": []
+  },
+  {
+    "query": "How do I recover deleted email messages?",
+    "expected": []
+  },
+  {
+    "query": "How do I configure a static IP address?",
+    "expected": []
+  },
+  {
+    "query": "How do I install a printer?",
+    "expected": []
+  },
+  {
+    "query": "How do I encrypt a hard drive?",
+    "expected": []
+  },
+  {
+    "query": "How do I reset my payroll password?",
+    "expected": []
+  },
+  {
+    "query": "How do I update router firmware?",
+    "expected": []
+  },
+  {
+    "query": "How do I repair a broken laptop screen?",
+    "expected": []
+  },
+  {
+    "query": "How do I configure email forwarding?",
+    "expected": []
+  }
+]

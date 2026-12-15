@@ -1,0 +1,78 @@
+[
+    {
+        "article_id": "KB001",
+        "title": "VPN Password Reset",
+        "category": "VPN",
+        "content": "Open the company VPN portal. Select Forgot Password. Verify your registered email and follow the password reset instructions.",
+        "keywords": [
+            "vpn",
+            "password",
+            "reset",
+            "login"
+        ],
+        "tags": [],
+        "status": "published",
+        "version": 1,
+        "source": "data/knowledge_base.json",
+        "owner": null,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "article_id": "KB002",
+        "title": "Laptop Troubleshooting",
+        "category": "Hardware",
+        "content": "Restart your laptop, check available disk space, install pending updates and contact IT support if the issue continues.",
+        "keywords": [
+            "laptop",
+            "slow",
+            "restart",
+            "hardware"
+        ],
+        "tags": [],
+        "status": "published",
+        "version": 1,
+        "source": "data/knowledge_base.json",
+        "owner": null,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "article_id": "KB003",
+        "title": "Email Access Issues",
+        "category": "Email",
+        "content": "Check your internet connection, verify your credentials and restart your email application.",
+        "keywords": [
+            "email",
+            "outlook",
+            "mail",
+            "login"
+        ],
+        "tags": [],
+        "status": "published",
+        "version": 1,
+        "source": "data/knowledge_base.json",
+        "owner": null,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "article_id": "KB004",
+        "title": "WiFi Connectivity",
+        "category": "Network",
+        "content": "Check WiFi settings, reconnect to the company network and restart your network adapter if necessary.",
+        "keywords": [
+            "wifi",
+            "internet",
+            "network",
+            "connection"
+        ],
+        "tags": [],
+        "status": "published",
+        "version": 1,
+        "source": "data/knowledge_base.json",
+        "owner": null,
+        "created_at": null,
+        "updated_at": null
+    }
+]

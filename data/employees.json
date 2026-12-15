@@ -1,0 +1,21 @@
+
+[
+    {
+        "employee_id": "EMP1024",
+        "name": "John Smith",
+        "department": "Engineering",
+        "email": "john@example.com"
+    },
+    {
+        "employee_id": "EMP1025",
+        "name": "Sarah Johnson",
+        "department": "Finance",
+        "email": "sarah@example.com"
+    },
+    {
+        "employee_id": "EMP1026",
+        "name": "David Brown",
+        "department": "Marketing",
+        "email": "david@example.com"
+    }
+]
