@@ -1,0 +1,43 @@
+
+FROM python:3.14-slim AS runtime
+
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    PIP_NO_CACHE_DIR=1
+
+WORKDIR /opt/itassist
+
+COPY requirements.txt requirements-api.txt requirements-ui.txt ./
+
+RUN python -m pip install \
+    -r requirements.txt \
+    -r requirements-api.txt \
+    -r requirements-ui.txt
+
+RUN groupadd --gid 10001 itassist && \
+    useradd --uid 10001 --gid 10001 \
+    --create-home itassist && \
+    mkdir -p data logs seed_data
+
+COPY --chown=10001:10001 app/ app/
+COPY --chown=10001:10001 scripts/ scripts/
+
+COPY --chown=10001:10001 \
+    run_api.py run_dashboard.py run_itassist.py ./
+
+COPY data/employees.json \
+     data/knowledge_base.json \
+     data/sample_tickets.json \
+     seed_data/
+
+COPY --chown=10001:10001 \
+    .streamlit/config.toml .streamlit/config.toml
+
+RUN chown -R 10001:10001 data logs
+
+ENV ITASSIST_BIND_HOST=0.0.0.0 \
+    ITASSIST_HYBRID_RAG=false
+
+EXPOSE 8000
+
+CMD ["python", "-m", "scripts.railway_start"]
