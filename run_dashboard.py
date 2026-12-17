@@ -53,8 +53,23 @@ with st.sidebar.form('login',clear_on_submit=True):
     password=st.text_input('Password',type='password')
     login=st.form_submit_button('Sign in / new session',disabled=not ready)
 if login:
-    try: attach(api.login(employee,password))
-    except ApiError as exc: st.sidebar.error(str(exc))
+    employee_id = employee.strip().upper()
+
+    if not employee_id:
+        st.sidebar.warning("Please enter your Employee ID.")
+
+    elif not password:
+        st.sidebar.warning("Please enter your password.")
+
+    elif len(employee_id) > 32 or len(password) > 128:
+        st.sidebar.warning("Invalid credential length.")
+
+    else:
+        try:
+            attach(api.login(employee_id, password))
+
+        except ApiError as exc:
+            st.sidebar.error(str(exc))
 with st.sidebar.expander('Resume existing session'):
     with st.form('resume',clear_on_submit=True):
         sid=st.text_input('Session ID')
